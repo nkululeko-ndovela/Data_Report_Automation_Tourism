@@ -1,0 +1,31 @@
+# Python files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment / secrets
+.env
+*.key
+*.pem
+*.crt
+
+# Data files (raw & sensitive)
+data/*.xlsx
+data/*.csv
+
+# Reports (generated)
+reports/*.pdf
+reports/charts/*.png
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
