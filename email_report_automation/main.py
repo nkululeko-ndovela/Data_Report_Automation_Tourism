@@ -6,13 +6,11 @@ import matplotlib.pyplot as plt
 from datetime import datetime
 from io import BytesIO
 import schedule, time, smtplib
-
 from reportlab.lib.pagesizes import A4
 from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Image, Table, TableStyle, PageBreak)
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.units import mm
-
 from email.mime.multipart import MIMEMultipart
 from email.mime.base import MIMEBase
 from email.mime.text import MIMEText
@@ -25,7 +23,7 @@ CHARTS_DIR = os.path.join(REPORTS_DIR, "charts")
 LOGO_PATH = "assets/logo.png"  
 
 EMAIL_SENDER = ""
-EMAIL_PASSWORD = ""  # Use App Passwords for Gmail
+EMAIL_PASSWORD = ""  
 EMAIL_RECEIVERS = ["","",""]
 EMAIL_RECEIVERS = EMAIL_RECEIVERS
 
